@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title> call back function</title>
+    </head>
+    <body>
+        <h2> javascript call back function</h2>
+        <script>
+            function display(result){
+                document.write ("sum="+result);
+                    
+                }
+                function add(a,b,callback){
+                    var sum=a+b;
+                    callback(sum);
+            }
+            add(10,20,display);
+        </script>
+        </body>
+        </html>
+ 

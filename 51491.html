@@ -1,0 +1,71 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Simple Calculator</title>
+</head>
+<body>
+
+<h2>Simple Calculator</h2>
+
+Enter First Number:
+<input type="number" id="n1"><br><br>
+
+Enter Second Number:
+<input type="number" id="n2"><br><br>
+
+<button onclick="add()">Addition</button>
+<button onclick="sub()">Subtraction</button>
+<button onclick="mul()">Multiplication</button>
+<button onclick="div()">Division</button>
+
+<h3 id="result">Result will appear here</h3>
+
+<script>
+
+// Arrow function for addition
+let add = () => {
+    let a = Number(document.getElementById("n1").value);
+    let b = Number(document.getElementById("n2").value);
+
+    document.getElementById("result").innerHTML =
+        "Addition = " + (a + b);
+};
+
+// Arrow function for subtraction
+let sub = () => {
+    let a = Number(document.getElementById("n1").value);
+    let b = Number(document.getElementById("n2").value);
+
+    document.getElementById("result").innerHTML =
+        "Subtraction = " + (a - b);
+};
+
+// Arrow function for multiplication
+let mul = () => {
+    let a = Number(document.getElementById("n1").value);
+    let b = Number(document.getElementById("n2").value);
+
+    document.getElementById("result").innerHTML =
+        "Multiplication = " + (a * b);
+};
+
+// Arrow function for division
+let div = () => {
+    let a = Number(document.getElementById("n1").value);
+    let b = Number(document.getElementById("n2").value);
+
+    if (b == 0) {
+        document.getElementById("result").innerHTML =
+            "Cannot divide by zero";
+    }
+    else {
+        document.getElementById("result").innerHTML =
+            "Division = " + (a / b);
+    }
+};
+
+</script>
+
+</body>
+</html>
